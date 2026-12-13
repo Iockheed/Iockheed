@@ -8,17 +8,17 @@
 
 <br><br>
 
-<h1>About Me</h1>
+<h1>About Me ❄️</h1>
 
-im alex, a developer from spain whos been programming since the age of 9
+im alex, a developer from spain whos been programming since the age of 9 🎄
 
-i mainly work with **c# and python** and im comfortable using both **windows and linux**
+i mainly work with **c# and python** and im comfortable using both **windows and linux** 🎁
 
-my interests include quantitative finance algorithmic trading mathematics and cybersecurity
+my interests include quantitative finance algorithmic trading mathematics and cybersecurity ✨
 
-currently exploring quantitative research and developing my programming skills through personal projects
+currently exploring quantitative research and developing my programming skills through personal projects 🦌
 
-my long term goal is to work as a **quantitative researcher at jane street in london**
+my long term goal is to work as a **quantitative researcher at jane street in london** ⛄
 
 <br>
 
