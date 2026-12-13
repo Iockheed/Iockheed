@@ -1,9 +1,10 @@
-
 <div align="center">
 
-<a href="https://ibb.co/N2tHW8Hg">
-  <img src="https://i.ibb.co/d4jzkdzs/Iockheed.png" width="100%" alt="Lockheed Banner"/>
+<a href="https://myimgs.org/storage/images/104040/Iockheed_page-0001.jpg">
+  <img src="https://myimgs.org/storage/images/104040/Iockheed_page-0001.jpg" width="100%" alt="Lockheed Banner"/>
 </a>
+
+</div>
 
 <br><br>
 
