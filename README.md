@@ -10,7 +10,7 @@
 
 <h1>About Me</h1>
 
-im alejandro a developer from spain whos been programming since the age of 9
+im alex, a developer from spain whos been programming since the age of 9
 
 i mainly work with **c# and python** and im comfortable using both **windows and linux**
 
