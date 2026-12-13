@@ -3,11 +3,8 @@
 <a href="https://myimgs.org/storage/images/104040/Iockheed_page-0001.jpg">
   <img src="https://myimgs.org/storage/images/104040/Iockheed_page-0001.jpg" width="100%" alt="Lockheed Banner"/>
 </a>
-
 </div>
-
 <br><br>
-
 <h1>About Me ❄️</h1>
 
 im alex, a developer from spain whos been programming since the age of 9 🎄
