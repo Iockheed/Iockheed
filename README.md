@@ -1,3 +1,5 @@
+<a href="https://ibb.co/N2tHW8Hg"><img src="https://i.ibb.co/d4jzkdzs/Iockheed.png" alt="Iockheed" border="0"></a>
+
 # About Me:
 *i'm alejandro, a developer from spain who's been programming since the age of 9.<br><br>i mainly work with C# and Python and i'm comfortable using both Windows and Linux. i'm particularly interested in quantitative finance, algorithmic trading, mathematics and cybersecurity.<br><br>currently learning more about quantitative research and developing my programming skills through personal projects.<br><br>my long-term goal is to work as a quantitative researcher at Jane Street in London.*
 
