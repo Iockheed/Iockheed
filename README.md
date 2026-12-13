@@ -26,12 +26,7 @@ my long term goal is to work as a **quantitative researcher at jane street in lo
 
 <img src="https://skillicons.dev/icons?i=cs,py,powershell,bash,linux,windows&theme=dark" width="360"/>
 
-<br><br>
-
 Quantitative Research · Probability · Statistics · Mathematical Modelling
-
-<br><br>
-
 <sub>Building, learning and improving.</sub>
 
 </div>
